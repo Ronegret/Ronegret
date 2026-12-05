@@ -146,10 +146,10 @@ Kettlebell coach — a new 10–25 min research-backed workout each day (PWA).<b
 - **Dedícalo** — AI-personalized songs · `Suno/Udio`
 
 **🧪 Lab & Web experiments**
+- [Jukaa Tattoo](https://github.com/Ronegret/Jukaatattoo) — real client: full-colour anime tattoo artist in Santiago, picked by a 3-agency AI contest · daily Instagram sync · WhatsApp quote builder · 🌐 [Live](https://jukaatattoo.rodd.es) · 📖 [Case](https://rodrigonegrete.es/jukaa/)
 - [Vortex](https://github.com/Ronegret/vortex) — arcade mini-games portal · 🌐 [Live](https://vortex.rodd.es)
 - [Alto Foco](https://github.com/Ronegret/Altofoco) — photography studio site, Barcelona · 🌐 [Live](https://altofoco.rodd.es)
 - [La Óptica Online](https://github.com/Ronegret/laopticaonline) — e-commerce CRO prototype · 🌐 [Live](https://laopticaonline.rodd.es)
-- [Jukaa Tattoo](https://github.com/Ronegret/Jukaatattoo) · 🌐 [Live](https://jukaatattoo.rodd.es)
 - [Ink Madrid](https://github.com/Ronegret/inkmdrid) · 🌐 [Live](https://inkmadrid.rodd.es)
 - [Ink BCN](https://github.com/Ronegret/inkbcn) · 🌐 [Live](https://inkbcn.rodd.es)
 - [Estudio CCSE](https://github.com/Ronegret/EstudioCCSE) — Spanish citizenship exam simulator
