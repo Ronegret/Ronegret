@@ -52,27 +52,59 @@ Gamified Dragon Ball Z portfolio — my career as a Saiyan power-up, driven by s
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://aem.rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/events-planner/screens/desktop-login.webp" alt="Events Planner preview" /></a>
+<h3>💍 <a href="https://github.com/Ronegret/events-planner">Events Planner</a></h3>
+Operating system for weddings &amp; events — planner portal, couple view, offline-first.<br/>
+<code>PWA</code> <code>Supabase</code> <code>offline-first</code><br/>
+🌐 <b><a href="https://aem.rodd.es">Live demo →</a></b>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.invitoo.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/og/invitoo.jpg" alt="Invitoo preview" /></a>
+<h3>💌 <a href="https://www.rodrigonegrete.es/invitoo/">Invitoo</a></h3>
+<b>My company.</b> Animated wedding invitations that open with a gesture — 47 openings, per-guest RSVP, couple dashboard and live photos on the day. From €149, one payment.<br/>
+<code>Next.js</code> <code>Stripe</code> <code>UX/UI</code> <code>Generative AI</code><br/>
+🌐 <b><a href="https://www.invitoo.es">invitoo.es →</a></b> · 📖 <a href="https://www.rodrigonegrete.es/invitoo/">Case study</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mariani.rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/og/mariani.jpg" alt="Mariani Tasty’s preview" /></a>
+<h3>🎂 <a href="https://www.rodrigonegrete.es/mariani/">Mariani Tasty’s</a></h3>
+Real client: Chilean home bakery in Florida — 87 AI-generated cakes, instant price per guest, WhatsApp ordering and a voice assistant, in ES/EN.<br/>
+<code>GSAP</code> <code>Lenis</code> <code>Web Speech API</code> <code>Z-Image-Turbo</code> <code>Claude Code</code><br/>
+🌐 <b><a href="https://mariani.rodd.es">Live site →</a></b> · 📖 <a href="https://www.rodrigonegrete.es/mariani/">Case study</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://isa.rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/og/isa.jpg" alt="ISA preview" /></a>
+<h3>☯️ <a href="https://www.rodrigonegrete.es/isa/">ISA</a></h3>
+Real client: Traditional Chinese Medicine therapist in Jaén — therapies explained without jargon, home-visit booking in two minutes by form, chat or voice.<br/>
+<code>HTML/CSS/JS</code> <code>Canvas 2D</code> <code>Web Speech API</code> <code>Claude Code</code><br/>
+🌐 <b><a href="https://isa.rodd.es">Live site →</a></b> · 📖 <a href="https://www.rodrigonegrete.es/isa/">Case study</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://copeteo.rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/og/copeteo.jpg" alt="Copeteo preview" /></a>
+<h3>🍸 <a href="https://www.rodrigonegrete.es/copeteo/">Copeteo</a></h3>
+Pocket cocktail bar in Spanish — tick what you have at home and it tells you what you can serve tonight and how, step by step.<br/>
+<code>Next.js 16</code> <code>React 19</code> <code>WebGL</code> <code>PWA</code><br/>
+🌐 <b><a href="https://copeteo.rodd.es">Live demo →</a></b> · 📖 <a href="https://www.rodrigonegrete.es/copeteo/">Case study</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/rodd-es/rodd-hero-og.jpg" alt="rodd.es preview" /></a>
 <h3>🗂️ <a href="https://github.com/Ronegret/rodd">rodd.es</a></h3>
 Open-source library of web resources — React components, animations & 3D.<br/>
 <code>React</code> <code>Three.js</code> <code>Framer Motion</code><br/>
 🌐 <b><a href="https://rodd.es">Live demo →</a></b>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://zodi.aibueno.es"><img width="100%" src="./assets/cards/zodi.png" alt="ZODI preview" /></a>
 <h3>🔮 <a href="https://github.com/Ronegret/zodi-pwa">ZODI</a></h3>
 AI astral oracle — horoscope, tarot, natal charts & numerology.<br/>
 <code>Next.js</code> <code>Capacitor</code> <code>Firebase</code> <code>AI</code><br/>
 🌐 <b><a href="https://zodi.aibueno.es">Live demo →</a></b>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://aem.rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/events-planner/screens/desktop-login.webp" alt="Events Planner preview" /></a>
-<h3>💍 <a href="https://github.com/Ronegret/events-planner">Events Planner</a></h3>
-Operating system for weddings &amp; events — planner portal, couple view, offline-first.<br/>
-<code>PWA</code> <code>Supabase</code> <code>offline-first</code><br/>
-🌐 <b><a href="https://aem.rodd.es">Live demo →</a></b>
 </td>
 <td width="50%" valign="top">
 <a href="https://play.dedicalo.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/playdedicalo/main/public/images/hero-how-to-play.png" alt="Dedícalo Play preview" /></a>
@@ -109,7 +141,6 @@ Kettlebell coach — a new 10–25 min research-backed workout each day (PWA).<b
 
 **🤖 AI & Automation**
 - [Just Enjoy](https://github.com/Ronegret/Justenjoy_tfm) — hyperautomation travel planner · `n8n (27 nodes)` `GPT-4.1` `Next.js`
-- [Invitoo](https://github.com/Ronegret/invitoo) — AI wedding invitations · `React` `Supabase`
 - **Iberdata** — AI Center-of-Excellence business case · `n8n` `RAG` `Playwright`
 - **ZODI BTO** — first conversational ZODI prototype · `Botpress`
 - **Dedícalo** — AI-personalized songs · `Suno/Udio`
