@@ -218,10 +218,10 @@ Kettlebell coach — a new 10–25 min research-backed workout each day (PWA).<b
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Ronegret&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&icon_color=00D4FF&ring_color=00D4FF" alt="stats" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ronegret&theme=github_dark" alt="GitHub stats" />
     </td>
     <td width="50%" align="center">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ronegret&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" alt="top languages" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ronegret&theme=github_dark" alt="Commits by time of day" />
     </td>
   </tr>
   <tr>
