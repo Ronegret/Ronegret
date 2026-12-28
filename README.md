@@ -68,6 +68,22 @@ Operating system for weddings &amp; events — planner portal, couple view, offl
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://chimpom.rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/og/chimpom.jpg" alt="Chimpom preview" /></a>
+<h3>🥁 <a href="https://www.rodrigonegrete.es/chimpom/">Chimpom</a></h3>
+Free browser peg game hosted by a rock-star guinea pig — 151 stages in 15 worlds, 16 bosses that telegraph their attacks, a code-generated song per stage and offline play. Difficulty measured with automated players.<br/>
+<code>JavaScript</code> <code>Canvas</code> <code>Web Audio</code> <code>Three.js</code> <code>Claude Code</code><br/>
+🌐 <b><a href="https://chimpom.rodd.es">Play →</a></b> · 📖 <a href="https://www.rodrigonegrete.es/chimpom/">Case study</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://flipera.rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/og/flipera.jpg" alt="Flipera preview" /></a>
+<h3>🎰 <a href="https://www.rodrigonegrete.es/flipera/">Flipera</a></h3>
+Free 3D pinball arcade in the browser — 24 two-level tables with their own world, music and mechanic, one shared light language, leaderboard and offline play.<br/>
+<code>Three.js</code> <code>Vite</code> <code>Capacitor</code> <code>Claude Code</code><br/>
+🌐 <b><a href="https://flipera.rodd.es">Play →</a></b> · 📖 <a href="https://www.rodrigonegrete.es/flipera/">Case study</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mariani.rodd.es"><img width="100%" src="https://raw.githubusercontent.com/Ronegret/rn-portfolio-2026/main/public/assets/og/mariani.jpg" alt="Mariani Tasty’s preview" /></a>
 <h3>🎂 <a href="https://www.rodrigonegrete.es/mariani/">Mariani Tasty’s</a></h3>
 Real client: Chilean home bakery in Florida — 87 AI-generated cakes, instant price per guest, WhatsApp ordering and a voice assistant, in ES/EN.<br/>
